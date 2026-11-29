@@ -1,8 +1,8 @@
-# Overlapping 1011 Sequence Detector in SystemVerilog
+# Overlapping 1011 Sequence Detector
 
 Feed a bit stream into a four-state SystemVerilog detector and find overlapping matches.
 
-[Open the interactive demo](https://thinh-2149.github.io/systemverilog-sequence-detector/) · [View verification runs](https://github.com/Thinh-2149/systemverilog-sequence-detector/actions)
+[Open the interactive demo](https://thinh-2149.github.io/1011-sequence-detector/) · [View verification runs](https://github.com/Thinh-2149/1011-sequence-detector/actions)
 
 ## Circuit behavior
 
